@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Five Flowers for Aisha 🌷</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  background: linear-gradient(180deg, #fff8fb, #fff0f6, #fffaf3);
+  color: #59404e;
+  text-align: center;
+}
+
+section {
+  padding: 65px 20px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+h1 {
+  color: #bd668c;
+  font-size: clamp(2rem, 7vw, 3rem);
+}
+
+h2 {
+  color: #bd668c;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  max-width: 620px;
+  margin: 15px auto;
+}
+
+.main-btn {
+  background: #d984a6;
+  color: white;
+  padding: 15px 26px;
+  border-radius: 30px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.main-btn:hover {
+  background: #bd668c;
+  transform: translateY(-2px);
+}
+
+.flowers {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  max-width: 750px;
+  margin: 35px auto;
+}
+
+.flower-card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 25px;
+  padding: 25px 22px;
+  box-shadow: 0 8px 25px rgba(200,120,160,0.10);
+  border: 1px solid #f9dfeb;
+}
+
+.flower {
+  font-size: 65px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.flower:hover {
+  transform: scale(1.12) rotate(5deg);
+}
+
+.message {
+  display: none;
+  line-height: 1.9;
+  margin-top: 20px;
+  font-size: 16px;
+  animation: fade 0.6s ease;
+}
+
+.message.show {
+  display: block;
+}
+
+.letter {
+  max-width: 700px;
+  margin: 30px auto;
+  line-height: 2;
+  font-size: 17px;
+  background: rgba(255,255,255,0.85);
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(200,120,160,0.08);
+  text-align: left;
+}
+
+.letter p {
+  margin-bottom: 22px;
+}
+
+.trend {
+  max-width: 520px;
+  margin: 30px auto;
+  min-height: 400px;
+  background: white;
+  border-radius: 24px;
+  padding: 25px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(200,120,160,0.12);
+}
+
+.trend-line {
+  font-size: 19px;
+  font-weight: bold;
+  min-height: 33px;
+  margin: 7px 0;
+  color: #252525;
+  animation: fade 0.5s ease;
+}
+
+.footer {
+  color: #b87592;
+  padding: 40px 20px;
+  line-height: 1.8;
+}
+
+.decor {
+  font-size: 60px;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 650px) {
+  .flowers {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .letter {
+    padding: 22px;
+    font-size: 16px;
+  }
+
+  .trend-line {
+    font-size: 17px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- OPENING -->
+<section class="hero">
+  <div class="decor">🌷🌸🌼</div>
+
+  <h1>Five Flowers for My Lifeline</h1>
+
+  <p class="subtitle">
+    A little something for my best friend.<br>
+    For the days when you need a reminder of just how wonderful you are.
+  </p>
+
+  <button class="main-btn"
+  onclick="document.getElementById('garden').scrollIntoView({behavior:'smooth'})">
+    Enter your little garden 🌷
+  </button>
+</section>
+
+
+<!-- THE FIVE FLOWERS -->
+<section id="garden">
+
+  <h1>Your Five Flowers 🌸</h1>
+
+  <p class="subtitle">
+    Tap each flower. Each one has something you deserve to hear.
+  </p>
+
+  <div class="flowers">
+
+    <!-- FLOWER 1 -->
+    <div class="flower-card">
+      <div class="flower" onclick="toggleMessage(1)">🌷</div>
+
+      <h2>Flower One — Your Worth</h2>
+
+      <div class="message" id="message1">
+        Aisha, your worth has never depended on your grades.
+        You are worthy on the days you get everything right,
+        and you are equally worthy on the days nothing seems to go right.
+        Never let an exam convince you that you are anything less
+        than the incredible person you are.
+      </div>
+    </div>
+
+
+    <!-- FLOWER 2 -->
+    <div class="flower-card">
+      <div class="flower" onclick="toggleMessage(2)">🌻</div>
+
+      <h2>Flower Two — Your Strength</h2>
+
+      <div class="message" id="message2">
+        Look at how far you've already come.
+        You've made it through days you thought would defeat you,
+        and somehow you're still here, still trying, still moving.
+        Give yourself credit, bestie. You're stronger than you think.
+      </div>
+    </div>
+
+
+    <!-- FLOWER 3 -->
+    <div class="flower-card">
+      <div class="flower" onclick="toggleMessage(3)">🌹</div>
+
+      <h2>Flower Three — Your Mind</h2>
+
+      <div class="message" id="message3">
+        You are intelligent, capable, and more prepared than your
+        nervousness sometimes allows you to believe.
+        You don't have to know everything to do well.
+        Take a breath, read the question, trust yourself, and give
+        your mind a chance to do what it knows.
+      </div>
+    </div>
+
+
+    <!-- FLOWER 4 -->
+    <div class="flower-card">
+      <div class="flower" onclick="toggleMessage(4)">🌼</div>
+
+      <h2>Flower Four — Your Effort</h2>
+
+      <div class="message" id="message4">
+        I know exams can be draining. I know some days you feel
+        like you've studied so much and still don't know enough.
+        But your effort is not meaningless. One question at a time,
+        one paper at a time. You don't have to conquer everything
+        today. Just keep showing up.
+      </div>
+    </div>
+
+
+    <!-- FLOWER 5 -->
+    <div class="flower-card">
+      <div class="flower" onclick="toggleMessage(5)">🪷</div>
+
+      <h2>Flower Five — A Reminder From Your Bestie</h2>
+
+      <div class="message" id="message5">
+        I believe in you, Aisha. Even when you're doubting yourself,
+        even when you're tired, even when you feel like giving up.
+        I hope you walk into those exam rooms knowing that you are
+        capable of so much more than you realize.
+
+        May Allah make everything easy for you, bless your efforts,
+        calm your heart, and grant you success in everything you're
+        working for.
+
+        You've got this, Lifeline. ❤️
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- KNAPPIE TREND -->
+<section id="surprise">
+
+  <h1>A Little Something Extra 💗</h1>
+
+  <p class="subtitle">
+    Because apparently five flowers weren't enough.
+  </p>
+
+  <button class="main-btn" onclick="startTrend()">
+    Open your surprise ✨
+  </button>
+
+  <div class="trend">
+    <div id="trendLines"></div>
+  </div>
+
+</section>
+
+
+<!-- PERSONAL LETTER -->
+<section id="letter">
+
+  <h1>Something I Wanted You to Know 💌</h1>
+
+  <div class="letter">
+
+    <p>
+      I know my best friend, and honestly, it makes me a little
+      disappointed that after more than a year of friendship,
+      I still haven't managed to get you actual flowers. 😭
+    </p>
+
+    <p>
+      So I thought, why not give you something different?
+      These may not be the flowers you can hold in your hands,
+      but they're my little technological flowers, made just for you.
+      They won't wilt, dry up, or go bad.
+    </p>
+
+    <p>
+      They'll always be here on your phone whenever you need a little
+      reminder of how amazing, strong, intelligent, and worthy you are.
+      Especially now, when you're doing your exams, I hope these flowers
+      remind you to be kinder to yourself, believe in yourself,
+      and keep going.
+    </p>
+
+    <p>
+      You have so much in you, Aisha, and I hope you never forget that.
+    </p>
+
+    <p>
+      And honestly, I doubt anyone else would ever do this for you.
+      You see these kinds of things all over TikTok, but seeing them
+      and actually making one for someone are two different things.
+      So I wanted to be the first to do this for you, and hopefully
+      the last, because I don't intend on anyone else taking my little
+      creative spot. 😂
+    </p>
+
+    <p>
+      I may not be the first person to give you flowers in life,
+      but I hope I'm the first to give you flowers like these.
+      And perhaps the last one to put this much technology into
+      making you smile.
+    </p>
+
+    <p>
+      You deserve the little things, too, Lifeline. ❤️
+    </p>
+
+    <p>
+      I hope when your exams are over, you come back to this page
+      and smile, remembering that someone was rooting for you
+      the whole time.
+    </p>
+
+    <<p>
+      May Allah bless you with knowledge, ease your worries,
+      reward your hard work, and open doors for you that you never
+      imagined possible.
+    </p>
+
+    <p><strong>Always your bestie — your Lifeline's lifeline. 🌷</strong></p>
+
+  </div>
+
+</section>
+
+
+<!-- ENDING -->
+<section>
+  <div class="decor">🌷💗🌸</div>
+
+  <h1>You've Got This, Aisha.</h1>
+
+  <p class="subtitle">
+    One paper at a time. One day at a time.<br>
+    Keep believing in yourself. Allah is with you.
+  </p>
+</section>
+
+
+<footer class="footer">
+  Made with love, a little technology,<br>
+  and five flowers that won't fade. 🌷
+</footer>
+
+
+<script>
+
+function toggleMessage(number) {
+  const message = document.getElementById("message" + number);
+  message.classList.toggle("show");
+}
+
+
+const trend = [
+  "K 😍",
+  "Kn ❤️",
+  "Kna 🥺 ❣️",
+  "Knap 😭 💞",
+  "Knapp 🥺 ❤️ 👸",
+  "Knappi 😽",
+  "Knappie 😘",
+  "Knappie I 😭 💞",
+  "Knappie I lo 😊 💋",
+  "Knappie I lov 😍 ❤️",
+  "Knappie I love ❤️",
+  "Knappie I love y ❤️",
+  "Knappie I love yo 😍 💋",
+  "Knappie I love you 😋 ❣️",
+  "Knappie I love you s ⭐ 💞",
+  "Knappie I love you so much 🥺 💗 💗"
+];
+
+let running = false;
+
+function startTrend() {
+  if (running) return;
+
+  running = true;
+
+  const container = document.getElementById("trendLines");
+  container.innerHTML = "";
+
+  let i = 0;
+
+  function showNext() {
+    if (i >= trend.length) {
+      running = false;
+      return;
+    }
+
+    const line = document.createElement("div");
+    line.className = "trend-line";
+    line.textContent = trend[i];
+
+    container.appendChild(line);
+
+    i++;
+    setTimeout(showNext, 650);
+  }
+
+  showNext();
+}
+
+</script>
+
+</body>
+</html>
